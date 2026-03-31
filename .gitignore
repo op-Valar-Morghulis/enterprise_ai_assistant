@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.env
+.venv
+venv/
+env/
+.env/
+*.egg-info/
+dist/
+build/
+
+# 向量库 / 数据
+chroma/
+faiss/
+data/
+docs/
+
+# 日志
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
